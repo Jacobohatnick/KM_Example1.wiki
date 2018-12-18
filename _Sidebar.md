@@ -1,16 +1,14 @@
 ### Acquisition Planning
-***
-
-### Request for Contracting (RFC)
-***
-
-#### Overview
-#### How to Submit an RFC
-#### Documentation
-#### Requisitions & Funding
-#### Special Topics
-##### Information Technology
+##### Cut-Off Dates & Milestones
+##### Defining Needs & Requirements
+##### Advanced Acquisition Plan
+##### Market Research
+##### Requisitions & Funding
+##### Preparing the Request for Contracting (RFC)
+##### Information Technology 
 ##### Non-Competitive Actions
+***
+
  ### Solicitation Preparation
 ***
 
